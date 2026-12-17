@@ -19,10 +19,12 @@ jobs:
           username: ${{ roya123 }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
 
+      
       - name: Build and Push Docker Image
         uses: docker/build-push-action@v6
         with:
           context: .
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/laptop-recommender:latest
+          tags: roya123/laptop-recommender:latest
+
 
