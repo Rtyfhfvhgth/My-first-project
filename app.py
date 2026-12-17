@@ -3,7 +3,7 @@
 # ---- Student details (edit these three lines) ----
 STUDENT_NAME = "Roya Hany Saad"
 STUDENT_ID = "220250022"
-DOCKER_USER = "Roya_Hany"
+DOCKER_USER = "roya123"
 
 # ---- Catalog: (id, name, price USD, RAM GB, storage GB, weight kg, type) ----
 CATALOG = [
